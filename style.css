@@ -38,6 +38,11 @@ header {
   display: flex;
   flex-wrap: wrap;
 }
+/* Footer */
+footer {
+  padding: 20px;
+  text-align: center;
+  background: #ddd;
 /* Main column */
 .main {
   flex: 70%;
