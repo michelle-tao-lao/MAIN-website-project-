@@ -59,12 +59,15 @@ footer {
 a:link {
   color: #3ce2c6;
 }
-
+  
 /* visited link */
 a:visited {
   color: #7db94b;
 }
-
+/* mouse over link */
+  a:hover {
+  color: hotpink;
+}
 /* selected link */
 a:active {
   color: blue;
