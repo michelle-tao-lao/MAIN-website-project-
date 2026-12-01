@@ -17,7 +17,7 @@ header {
 /* Top navigation bar */
 .navbar {
   display: flex;
-  background-color: #333;
+  background-color: #290953;
 }
 
 /* Navigation bar links */
@@ -30,7 +30,7 @@ header {
 
 /* Change color on hover */
 .navbar a:hover {
-  background-color: #ddd;
+  background-color: #6500cd;
   color: black;
 }
 /* Column container */
@@ -42,7 +42,8 @@ header {
 footer {
   padding: 20px;
   text-align: center;
-  background: #ddd;
+  background: #58a785;
+}
 /* Main column */
 .main {
   flex: 70%;
