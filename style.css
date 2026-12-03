@@ -10,7 +10,7 @@ body {
 header {
   padding: 60px;
   text-align: center;
-  background: #1abc9c;
+  background-image: image(17).jpeg;
   color: white;
 }
 .BIG {
