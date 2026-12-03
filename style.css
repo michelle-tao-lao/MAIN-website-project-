@@ -59,11 +59,7 @@ footer {
 }
 #div3 {
   border-radius: 25px;
-  background-image: src="image(14).jpeg";
-  background-position: left top;
-  padding: 20px; 
-  width: 200px;
-  height: 150px;  
+  <img src="image(17).jpeg">
 }
 /* Main column */
 .main {
