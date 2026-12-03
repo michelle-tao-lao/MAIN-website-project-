@@ -29,7 +29,7 @@ ul li {
 }
 
 ul li a {
-  display: block;
+  display: flex;
   color: #b08df6;
   text-align: center;
   padding: 14px 16px;
