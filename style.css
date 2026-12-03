@@ -15,9 +15,33 @@ header {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  color: white;
-  
+  color: white;  
+}/* Default header styles & fallback image */
+.site-header {
+  height: 300px;
+  background-image: url('images/default-header.jpg');
+  background-size: cover;
+  background-position: center;
 }
+
+/* Override for the Home Page */
+.home-page .site-header {
+  background-image: url('images/home-header.jpg');
+}
+
+/* Override for the About Page */
+.about-page1 .site-header {
+  background-image: url('images/about-header.jpg');
+}
+/* Override for the About Page */
+.about-page2 .site-header {
+  background-image: url('images/about-header.jpg');
+}
+/* Override for the About Page */
+.about-page3 .site-header {
+  background-image: url('images/about-header.jpg');
+}
+
 .BIG {
   font-size: 60px;
 }
