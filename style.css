@@ -12,7 +12,7 @@ body {
   text-align: center;
   background-color: #3ce2c6;
   height: 300px;
-  background-image: src="chocolate bars.jpg" alt="Some brown color chocolate milk bars";
+  background-image: src="chocolate bars.jpg" alt="Some brown color milk chocolate bars";
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -21,12 +21,12 @@ body {
 
 /* Override for the Home Page */
 .home-page .site-header {
-  background-image: src="chocolate bars.jpg" alt="Some brown color chocolate milk bars";
+  background-image: src="chocolate bars.jpg" alt="Some brown color milk chocolate bars";
 }
 
 /* Override for the About Page */
 .about-page1 .site-header {
-  background-image: url('images/about-header.jpg');
+  background-image: src="chocolate components.jpeg" alt="Ingredients of chocolate like cacao bean and fined grounded cacao powder are present, and melted chocolate that hasn't frozen yet in the silicon mold";
 }
 /* Override for the About Page */
 .about-page2 .site-header {
