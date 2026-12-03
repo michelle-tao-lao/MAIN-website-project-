@@ -47,11 +47,6 @@ ul li a.active {
   background-color: #6500cd;
   color: #fff;
  }
-.container {
-  display: grid;
-  grid-template-columns: 1fr 1fr; /* Creates two equal-width columns */
-  gap: 20px; /* Adds space between the columns */
-}
 /* Footer */
 footer {
   padding: 20px;
