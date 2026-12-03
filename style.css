@@ -10,8 +10,13 @@ body {
 header {
   padding: 60px;
   text-align: center;
+  background-color: #3ce2c6;
   background-image: src="chocolate bars.jpg" alt="Some brown color chocolate milk bars";
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   color: white;
+  
 }
 .BIG {
   font-size: 60px;
