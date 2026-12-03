@@ -13,6 +13,7 @@ header {
   background: #1abc9c;
   color: white;
 }
+.navbar {
 ul {
   list-style-type: none;
   margin: 0;
@@ -43,6 +44,7 @@ ul li a:hover:not(.active) {
 ul li a.active {
   background-color: #6500cd;
   color: #fff;
+ }
 }
 /* Column container */
 .container {  
