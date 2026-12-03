@@ -55,22 +55,8 @@ footer {
   .container, .navbar {   
     flex-direction: column;
   }
-  /* unvisited link */
-  a:link, a:visited {
-  color:  #3ce2c6;
-  border: 2px solid #3ce2c6;
-  padding: 10px 20px;
-  text-align: center;
-  text-decoration: none;
-  display: inline-block;
+  ul li a:hover:not(.active) {
+  background-color: #6500cd;
+  color: #fff;
 }
 
-a:hover, a:active {
-  background-color: b08df6;
-  color: white;
-   border: 2px solid #3ce2c6;
-  padding: 10px 20px;
-  text-align: center;
-  text-decoration: none;
-  display: inline-block;
-}
