@@ -7,26 +7,21 @@ body {
   margin: 0;
 }
 
-header {
+.site-header {
   padding: 60px;
   text-align: center;
   background-color: #3ce2c6;
+  height: 300px;
   background-image: src="chocolate bars.jpg" alt="Some brown color chocolate milk bars";
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   color: white;  
-}/* Default header styles & fallback image */
-.site-header {
-  height: 300px;
-  background-image: url('images/default-header.jpg');
-  background-size: cover;
-  background-position: center;
 }
 
 /* Override for the Home Page */
 .home-page .site-header {
-  background-image: url('images/home-header.jpg');
+  background-image: src="chocolate bars.jpg" alt="Some brown color chocolate milk bars";
 }
 
 /* Override for the About Page */
