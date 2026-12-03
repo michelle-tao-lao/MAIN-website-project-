@@ -19,6 +19,7 @@ ul {
   padding: 0;
   overflow: hidden;
   background-color: #290953;
+  position: sticky;
   top: 0;
   width: 100%;
 }
