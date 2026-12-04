@@ -23,12 +23,14 @@ h3 {
 }
 
 header{
-  padding: 60px;
+  padding: 55px;
   text-align: center;
   background-color: #3ce2c6;
+  background-image: src="images/chocobasic.jpg" alt="Chocolate bars";
   Background-image: cover;
   background-position: center;
-  color: white;  
+  color: white; 
+  background-repeat: no-repeat;
 }
 ul {
   list-style-type: none;
