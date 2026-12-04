@@ -72,12 +72,7 @@ ul li a.active {
   background-color: #6500cd;
   color: #fff;
  }
-/* Footer */
-footer {
-  padding: 20px;
-  text-align: center;
-  background: #58a785;
-}
+
 /* Main column */
 .main {
   flex: 70%;
