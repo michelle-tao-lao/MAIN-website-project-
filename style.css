@@ -8,33 +8,13 @@ body {
   margin: 0;
 }
 
-.site-header {
+header{
   padding: 60px;
   text-align: center;
+  background-color: #3ce2c6;
   height: 300px;
-  background-image: src="images/chocobasic.jpg" alt="Some brown color milk chocolate bars";
-  background-size: cover;
   background-position: center;
-  background-repeat: no-repeat;
   color: white;  
-}
-
-/* Override for the Home Page */
-.home-page .site-header {
-  background-image: url("chocobasic.jpg") alt="Some brown color milk chocolate bars";
-}
-
-/* Override for the About Page */
-.about-page1 .site-header {
-  background-image: url("https://github.com/michelle-tao-lao/MAIN-website-project-/blob/88a343fdadbe3414d811ec3621a03984cee961b4/chocolatecomponents.jpg") alt="Ingredients of chocolate like cacao bean and fined grounded cacao powder are present, and melted chocolate that hasn't frozen yet in the silicon mold";
-}
-/* Override for the About Page */
-.about-page2 .site-header {
-  background-image: url('images/about-header.jpg');
-}
-/* Override for the About Page */
-.about-page3 .site-header {
-  background-image: url('images/about-header.jpg');
 }
 
 .BIG {
