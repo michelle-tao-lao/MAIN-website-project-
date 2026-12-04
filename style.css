@@ -26,16 +26,6 @@ header{
   background-color: #3ce2c6;
   background-position: center;
   color: white;  
-}
-
-.BIG {
-  font-size: 50px;
-}
-
-.SEMIBIG {
-  font-size: 20px;
-}
-
 ul {
   list-style-type: none;
   margin: 0;
@@ -67,6 +57,15 @@ ul li a.active {
   background-color: #6500cd;
   color: #fff;
  }
+}
+
+.BIG {
+  font-size: 50px;
+}
+
+.SEMIBIG {
+  font-size: 20px;
+}
 
 /* Main column */
 .main {
