@@ -6,7 +6,12 @@
 body {
   font-family: Arial;
   margin: 0;
-}
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  margin: 0;
+  text-align: center;
+    }
 
 h2 {
   text-align: center;
