@@ -9,6 +9,14 @@ body {
   background-color: 86bdd0;
     }
 
+img {
+  width: 350px;
+  height: auto;
+  border-radius: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 h2 {
   text-align: center;
 }
