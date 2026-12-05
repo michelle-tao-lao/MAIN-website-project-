@@ -82,18 +82,17 @@ ul li a.active {
   font-size: 20px;
 }
 
-footer {
-  background-color: #58a785;
-  padding: 8px;
-  text-align: center;
-}
-
-
 .grid-container {
   display: grid;
   /* Creates two equal-width columns (use e.g. '1fr 2fr' for a sidebar + main layout) */
   grid-template-columns: 1fr 1fr; 
   gap: 20px;
+}
+
+footer {
+  background-color: #58a785;
+  padding: 8px;
+  text-align: center;
 }
 
 /* Responsive layout - when the screen is less than 700px wide, make the two columns stack on top of each other instead of next to each other */
