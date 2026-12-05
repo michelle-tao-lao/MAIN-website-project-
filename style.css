@@ -82,12 +82,12 @@ ul li a.active {
   font-size: 20px;
 }
 
-/* Main column */
-.main {
-  flex: 70%;
-  background-color: white;
-  padding: 20px;
-} 
+footer {
+  background-color: #58a785;
+  padding: 8px;
+  text-align: center;
+}
+
 
 .grid-container {
   display: grid;
