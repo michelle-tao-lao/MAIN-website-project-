@@ -41,7 +41,7 @@ header{
   background-position: center;
   color: white; 
   background-repeat: no-repeat;
-  border: 8px solid #094858;
+  border: 12px double #094858;
 }
 ul {
   list-style-type: none;
